@@ -54,6 +54,7 @@ A compromised dependency, GitHub Action, or workflow.
 - In every repository with code, pull requests check each commit for a DCO sign-off, and OpenSSF Scorecard reviews the repository's security practices.
 - GitHub secret scanning for known provider patterns is on for every repository.
 - This repository's workflows pin each GitHub Action to a commit SHA.
+- In engine and backend, the Claude review workflows read an Anthropic API key from an organization secret that only those two repositories can use. The key's Console workspace has a monthly spend limit. The workflows' token can't push, approve, or merge, and pull requests from forks never get the key on their own: a person with write access has to ask with `@claude` ([#55](https://github.com/openpickleball/.github/issues/55)).
 - In backend, Dependabot proposes updates to Python dependencies, Actions, and base images every week, and an audit workflow checks the locked dependencies for known vulnerabilities on every pull request and every week.
 
 ## Known gaps
@@ -63,6 +64,7 @@ A compromised dependency, GitHub Action, or workflow.
 - Security reports go to the same general inbox as other mail.
 - During the founding phase, if the steward can't be reached, the backup owner can act as an owner only after 30 days or on a written request ([Backup owner](../../GOVERNANCE.md#backup-owner)). That is longer than the Critical fix target.
 - A database trigger can't stop the audit log table's owner or a database superuser, who can turn it off ([ADR 0007](https://github.com/openpickleball/backend/blob/main/docs/adr/0007-append-only-audit-log.md)). The work to keep the app's database role from being either is still open ([backend #103](https://github.com/openpickleball/backend/issues/103)).
+- Anyone with write access to engine or backend can push a branch with an edited workflow and read the Anthropic API key. The spend limit caps what a leaked key can cost, and the key can be revoked in the Console ([#55](https://github.com/openpickleball/.github/issues/55)).
 - A repository with one maintainer has no required second review ([Required review in each repository](../../GOVERNANCE.md#required-review-in-each-repository)).
 
 ## Keeping this current

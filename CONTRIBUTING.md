@@ -50,6 +50,8 @@ The maintainers of the repository you opened it in respond to your pull request 
 
 If 3 business days pass with no reply, comment on the pull request to remind us.
 
+In `engine` and `backend`, Claude may also comment on your pull request with an automated first-pass review. A maintainer asks for it on pull requests from forks. Treat its comments like any reviewer's suggestions: fix what's right, and reply if you think one is wrong. It doesn't approve or merge anything, and a maintainer still reviews every change.
+
 When a reviewer requests changes, push updates to the same pull request, or reply if you disagree. Either way, the reviewer then looks at it again.
 
 If we're waiting on you and you don't reply for 30 days, we close the pull request with a friendly note. Ask us to reopen it, or open a new one, when you're ready to pick it back up.
