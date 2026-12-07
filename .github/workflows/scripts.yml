@@ -1,7 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 # Tests the Python scripts in scripts/: the pull request checks other
 # repositories run, and the label sync and response report an organization
-# owner runs locally.
+# owner runs locally. Also lints and tests the stale pull request tool in
+# stale_prs/.
 name: Scripts
 
 on:
@@ -24,3 +25,19 @@ jobs:
       - run: python3 -I scripts/test_check_pull_request.py
       - run: python3 -I scripts/test_sync_labels.py
       - run: python3 -I scripts/test_response_report.py
+
+  stale-prs:
+    name: stale-prs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: stale_prs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+      - run: uv run --frozen ruff check .
+      - run: uv run --frozen ruff format --check .
+      - run: uv run --frozen pytest -q
