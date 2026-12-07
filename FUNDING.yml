@@ -1,6 +1,6 @@
 # Funding for OPEN (Open Pickleball Evaluation Network)
-# Players never pay. Every dollar in and out is published:
-# https://opencollective.com/open-pickleball
+# Players never pay. OPEN has no fiscal host yet, so it accepts no
+# donations. Once it has one, every dollar in and out will be published.
+# See https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#funds
 
-open_collective: open-pickleball
 custom: ["https://www.openpb.org"]

@@ -111,9 +111,9 @@ A contributor role gives no claim to a seat on the board. Board seats are filled
 
 ## Funds
 
-[Open Source Collective](https://www.oscollective.org) (OSC), a nonprofit fiscal host, holds OPEN's funds. They are never kept in a personal account. Every dollar in and out is published on [OPEN's Open Collective page](https://opencollective.com/open-pickleball).
+OPEN has no fiscal host yet, so it holds no funds and accepts none. [Open Source Collective](https://www.oscollective.org) (OSC), a nonprofit fiscal host, declined OPEN's first application, and OPEN is applying again. Funds are never kept in a personal account. Once OPEN has a fiscal host, every dollar in and out will be published.
 
-OSC is a 501(c)(6) organization, so donations through it are not tax-deductible in the United States.
+OSC is a 501(c)(6) organization, so donations through it would not be tax-deductible in the United States.
 
 ### Expense policy
 
@@ -196,7 +196,7 @@ Nobody shares their personal recovery codes. Recovery codes are stored offline, 
 | DNS for openpb.org | Primary owner | Pending |
 | Hosting | Primary owner | Pending |
 | Email for openpb.org | Primary owner | Pending |
-| Open Collective | Steward | Second [collective admin](#collective-admins) (pending, issue #7) |
+| Open Collective | Steward | Second [collective admin](#collective-admins) |
 
 Pending means no second person can recover that asset yet.
 
