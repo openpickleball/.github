@@ -8,6 +8,8 @@ Different parts of OPEN are licensed differently, because code, documentation, d
 | SDKs, client libraries, API specifications, and integration libraries | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | Documentation, including the developer site's text (the `developers` repository), the published rating spec (the `rating-spec` repository), and the published evaluation of the reference engine, with its aggregate results, tables, and figures (the `evaluation` repository) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The developer site's code: its build configuration, workflows, and scripts (the `developers` repository) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| The partner docs site (the `partner-docs` repository): its text | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| The partner docs site's code (its builder, build configuration, workflows, and scripts), the OpenAPI reference it publishes, and its submission format page, which is part of the API specification (the `partner-docs` repository) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | The status page's configuration and workflows (the `status` repository), adapted from the Upptime template | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). The repository keeps Upptime's MIT notice in `LICENSE-MIT`. |
 | Player and match data | Not openly licensed (see below) |
 | The OPEN name and logo | Not licensed (see below) |
