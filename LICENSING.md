@@ -10,6 +10,7 @@ Different parts of OPEN are licensed differently, because code, documentation, d
 | The developer site's code: its build configuration, workflows, and scripts (the `developers` repository) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | The partner docs site (the `partner-docs` repository): its text | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The partner docs site's code (its builder, build configuration, workflows, and scripts), the OpenAPI reference it publishes, and its submission format page, which is part of the API specification (the `partner-docs` repository) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| The status page's configuration and workflows (the `status` repository), adapted from the Upptime template | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). The repository keeps Upptime's MIT notice in `LICENSE-MIT`. |
 | Player and match data | Not openly licensed (see below) |
 | The OPEN name and logo | Not licensed (see below) |
 | Brand files (the `brand-assets` repository) | The horizon artwork is CC BY 4.0. The fonts keep their [SIL Open Font License](https://openfontlicense.org/). Files that show the OPEN name or logo are not licensed (see below). The repository's `LICENSE.md` says which terms apply to each file. |
@@ -36,7 +37,7 @@ Player data is about real people, so the licenses above don't apply to it. Playe
 
 This repository holds both documentation and code, so it has two license files:
 
-- Code (the `scripts` directory, the `labels.toml` file the label sync reads, and any other script or program added here) is licensed under Apache-2.0, in `LICENSE-APACHE`. Each script, and `labels.toml`, carries an `SPDX-License-Identifier: Apache-2.0` line.
+- Code (the `scripts` directory, the `labels.toml` file the label sync reads, the `stale_prs` tool and the `stale-config.yml` file it reads, and any other script or program added here) is licensed under Apache-2.0, in `LICENSE-APACHE`. Each script, `labels.toml`, and `stale-config.yml` carries an `SPDX-License-Identifier: Apache-2.0` line.
 - Everything else is documentation, licensed under CC BY 4.0, in `LICENSE`. Creative Commons advises against its licenses for software, which is why the code is licensed separately.
 
 The exception is `CODE_OF_CONDUCT.md`, which is adapted from the Contributor Covenant and licensed under CC BY-SA 4.0.

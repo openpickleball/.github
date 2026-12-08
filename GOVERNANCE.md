@@ -103,15 +103,17 @@ During the founding phase, the steward may directly appoint the first maintainer
 
 ### Inactive members
 
-Organization members with no activity in any OPEN repository for 90 days are removed from the organization. Activity means commits, pull requests, issues, reviews, or comments. Removal is routine housekeeping, not a judgment, and anyone removed this way can return through the same path after their next merged pull request. This rule is separate from the six-month emeritus rule for maintainers. Owners are exempt, because the backup owner is often inactive by design.
+You can always come back. If you step away and are removed from the organization, your next merged pull request brings you back through the same path as the first time, with no application. Removal never takes anyone off the [contributor list](https://github.com/openpickleball/.github/blob/main/CONTRIBUTORS.md): credit for past work is permanent.
+
+Organization members with no activity in any OPEN repository for 90 days are removed from the organization. Activity means commits, pull requests, issues, reviews, or comments. Removal is routine housekeeping, not a judgment, and helping a few times a year is welcome. This rule is separate from the six-month emeritus rule for maintainers. Owners are exempt, because the backup owner is often inactive by design.
 
 A contributor role gives no claim to a seat on the board. Board seats are filled as described above.
 
 ## Funds
 
-[Open Source Collective](https://www.oscollective.org) (OSC), a nonprofit fiscal host, holds OPEN's funds. They are never kept in a personal account. Every dollar in and out is published on [OPEN's Open Collective page](https://opencollective.com/open-pickleball).
+OPEN has no fiscal host yet, so it holds no funds and accepts none. [Open Source Collective](https://www.oscollective.org) (OSC), a nonprofit fiscal host, declined OPEN's first application, and OPEN is applying again. Funds are never kept in a personal account. Once OPEN has a fiscal host, every dollar in and out will be published.
 
-OSC is a 501(c)(6) organization, so donations through it are not tax-deductible in the United States.
+OSC is a 501(c)(6) organization, so donations through it would not be tax-deductible in the United States.
 
 ### Expense policy
 
@@ -194,7 +196,7 @@ Nobody shares their personal recovery codes. Recovery codes are stored offline, 
 | DNS for openpb.org | Primary owner | Pending |
 | Hosting | Primary owner | Pending |
 | Email for openpb.org | Primary owner | Pending |
-| Open Collective | Steward | Second [collective admin](#collective-admins) (pending, issue #7) |
+| Open Collective | Steward | Second [collective admin](#collective-admins) |
 
 Pending means no second person can recover that asset yet.
 

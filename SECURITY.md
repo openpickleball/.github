@@ -8,7 +8,7 @@ OPEN will hold player profiles, match histories, and ratings that people depend 
 
 Report them privately in one of these ways:
 
-- Email **info@openpb.org**.
+- Email **security@openpb.org**.
 - Use GitHub's private reporting on the affected repository: open the **Security** tab and choose **Report a vulnerability**.
 
 Please include:

@@ -65,10 +65,10 @@ Players never pay. Our money rules are simple:
 1. Ratings are free forever, with no paid tiers or premium features.
 2. Players are never asked for money, in the app or at events.
 3. Support comes with no strings attached. Donors, grant makers, and sponsors get no say over ratings.
-4. Every dollar in and out is published.
+4. Every dollar in and out will be published.
 5. No advertisements.
 
-Open Source Collective, our fiscal host, holds our funds, and every transaction is public on [our Open Collective page](https://opencollective.com/open-pickleball). The [expense policy](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#funds) says what the money can pay for and how each expense is approved.
+We don't have a fiscal host yet, so we hold no funds and accept none. Open Source Collective, a nonprofit fiscal host, declined our first application, and we're applying again. Once we have a fiscal host, every dollar in and out will be published. The [expense policy](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#funds) says what the money can pay for and how each expense is approved.
 
 ## Repositories
 

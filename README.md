@@ -37,14 +37,15 @@ The issue forms and pull request template in [`.github`](.github) are shared the
 ## What else is here
 
 - [`CONTRIBUTORS.md`](CONTRIBUTORS.md): everyone who has helped build OPEN, in any repository, with code or without.
-- [`FUNDING.yml`](FUNDING.yml): the sponsor links GitHub shows on OPEN's repositories, pointing to [Open Collective](https://opencollective.com/open-pickleball), where every dollar in and out is published.
+- [`FUNDING.yml`](FUNDING.yml): the sponsor link GitHub shows on OPEN's repositories. It points to [openpb.org](https://www.openpb.org) until OPEN has a fiscal host and can take donations (see [Funds](GOVERNANCE.md#funds)).
 - [`.github/workflows`](.github/workflows): this repository's own checks (DCO sign-off, OpenSSF Scorecard, and the script tests), a monthly reminder issue for the membership review in [GOVERNANCE.md](GOVERNANCE.md), and the reusable `pull-request.yml` workflow every OPEN repository calls to check commit messages and pull request descriptions (its header shows how to call it).
 - [`actions/pull-request-check`](actions/pull-request-check): the step that workflow runs.
 - [`.pre-commit-hooks.yaml`](.pre-commit-hooks.yaml): the `commit-message` hook, which runs the same commit message rules locally.
 - [`docs/security`](docs/security): the [incident response plan](docs/security/incident-response.md), which says what OPEN does when something goes wrong with security, and the [threat model](docs/security/threat-model.md), which lists what OPEN protects, the threats it expects, and the controls and gaps today.
 - [`labels.toml`](labels.toml): the labels every OPEN repository shares. The contributing guide explains how to change them.
+- [`stale_prs`](stale_prs/README.md) and [`stale-config.yml`](stale-config.yml): the daily stale pull request workflow. It warns about pull requests with no activity for 30 days in any OPEN repository, then closes them 14 days later. Its README explains the GitHub App it runs as and every setting.
 - [`scripts`](scripts): `membership-review.sh`, which an organization owner runs locally for that review (it only reports and never changes membership); `check_pull_request.py`, the commit message and description rules; and `sync_labels.py`, which an organization owner runs locally to bring every repository's labels in line with `labels.toml` (it only prints a plan unless given `--apply`). The two Python scripts have their tests next to them.
 
 ## License
 
-The documentation here is licensed under CC BY 4.0 ([`LICENSE`](LICENSE)), and the code in `scripts`, `actions`, and the workflows, plus `labels.toml`, under Apache-2.0 ([`LICENSE-APACHE`](LICENSE-APACHE)). The Code of Conduct is adapted from the Contributor Covenant and licensed under CC BY-SA 4.0. See [LICENSING.md](LICENSING.md) for details.
+The documentation here is licensed under CC BY 4.0 ([`LICENSE`](LICENSE)), and the code in `scripts`, `stale_prs`, `actions`, and the workflows, plus `labels.toml` and `stale-config.yml`, under Apache-2.0 ([`LICENSE-APACHE`](LICENSE-APACHE)). The Code of Conduct is adapted from the Contributor Covenant and licensed under CC BY-SA 4.0. See [LICENSING.md](LICENSING.md) for details.
