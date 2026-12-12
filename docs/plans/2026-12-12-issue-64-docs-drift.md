@@ -38,7 +38,7 @@ Domain skills: humanizer: invoke (public prose; plain language, no em dashes, no
    ```markdown
    ## Built so far
 
-   No OPEN rating is live. Every rating these show is a demonstration rating.
+   No OPEN rating is live. Any rating you see in the tools below is a demonstration rating.
 
    - Reference engine: [version 1.0.0](https://pypi.org/project/openpickleball-engine/) is published
    - Results API for approved platforms, clubs, and tournaments to submit matches
