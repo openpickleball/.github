@@ -54,7 +54,7 @@ We follow coordinated disclosure. Please keep the details private until 90 days 
 
 ## Supported versions
 
-OPEN is in early development and has no stable releases yet. Security fixes are made on each repository's default branch.
+OPEN is in early development. The [rating engine](https://github.com/openpickleball/engine) has a stable release line, 1.0.x. Security fixes are made on each repository's default branch.
 
 ## Good-faith research
 

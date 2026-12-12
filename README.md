@@ -13,8 +13,10 @@ This repository holds the organization profile and shared community files for OP
 | [backend](https://github.com/openpickleball/backend) | Backend services and APIs |
 | [frontend](https://github.com/openpickleball/frontend) | The public app |
 | [developers](https://github.com/openpickleball/developers) | The developer site at [dev.openpb.org](https://dev.openpb.org) |
+| [partner-docs](https://github.com/openpickleball/partner-docs) | The partner docs site at [partner.openpb.org](https://partner.openpb.org) |
+| [status](https://github.com/openpickleball/status) | The public status page at [status.openpb.org](https://status.openpb.org) |
 | [evaluation](https://github.com/openpickleball/evaluation) | The published evaluation of the reference engine: methodology, results, and the pre-registered test |
-| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, typography, and the brand guidelines |
+| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, and typography (brand guidelines are not yet published) |
 
 ## Shared community files
 
