@@ -10,6 +10,7 @@ Domain skills: humanizer: invoke (public prose; plain language, no em dashes, no
 2. Player sign-ups stay open during the comment period. Leagues and partner platforms start only after it ends and the outcome is recorded on issue #63.
 3. The notice states now that OPEN has no legal entity, that its policies had no legal review, and that control passes to the board. A frontend issue tracks adding this to the Privacy Policy and Terms.
 4. Commits, pushes, and pull requests are allowed on `issue-63-*` branches only.
+5. After review, the owner approved nine wording changes to the notice: the opening date and where it is posted, a definite reset, emailed comments summarized without names, what stays after deletion, confirmed matches only, what leagues need first, the handover wording, the roadmap link, and "league or app".
 
 ## Facts checked on 2026-12-19
 
@@ -55,9 +56,11 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    Comments are open for 30 days from the day this notice is announced in [GitHub Discussions](https://github.com/openpickleball/.github/discussions/categories/announcements). The announcement gives the closing date. Reply there, or email info@openpb.org if you would rather not comment in public. Please keep real player names, contact details, and match histories out of public posts.
 
-   After that, the steward records what people said and what changed on [issue #63](https://github.com/openpickleball/.github/issues/63). The pilot opens only after that, and no league or partner platform sends in real matches before it does.
+   After that, the steward records what people said and what changed on [issue #63](https://github.com/openpickleball/.github/issues/63). Comments sent by email are summarized without names. The pilot opens only after that, and no league or partner platform sends in real matches before it does.
 
-   You can already sign up at [app.openpb.org](https://app.openpb.org). OPEN may erase everything recorded before the pilot opens, accounts included, so you may need to sign up again.
+   We will post the opening date in the same Announcements category and on issue #63. Until then, nothing you record is permanent.
+
+   You can already sign up at [app.openpb.org](https://app.openpb.org). OPEN will erase everything recorded before the pilot opens, accounts included, so you will need to sign up again.
 
    ## Who runs it and who holds the data
 
@@ -69,7 +72,7 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    Every rating you see in the pilot is a demonstration rating. It may be wrong, and it may change a lot. Please don't use one to decide who can enter an event.
 
-   Ratings stay demonstrations until two things have happened: the rating engine has been tuned on enough real matches, and the governing board has approved official ratings. The steward can't declare a rating official.
+   Ratings stay demonstrations at least until the rating engine has been tuned on enough real matches and the governing board has approved official ratings. The [roadmap](https://github.com/openpickleball/.github/blob/main/ROADMAP.md#required-before-ratings-go-live) lists what else has to be finished first. The steward can't declare a rating official.
 
    ## How matches are used
 
@@ -79,14 +82,14 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    ## Matches are permanent
 
-   Once the pilot opens, matches stay in OPEN's record for good. A wrong match can be disputed, corrected, or voided, but the record of it stays. When the board approves official ratings, OPEN will calculate them from the whole record, so your pilot matches will count.
+   Once the pilot opens, matches stay in OPEN's record for good. A wrong match can be disputed, corrected, or voided, but the record of it stays. When the board approves official ratings, OPEN will calculate them from the whole record, so your confirmed pilot matches will count.
 
    ## If you want to leave
 
    You can do both of these in the app at any time, under Settings:
 
    - **Copy of your data** gives you a file with your profile, matches, and ratings.
-   - **Delete your account** removes your name, email address, and other personal details. Your matches stay, because other players' ratings depend on them. Other players see "Private player" in place of your name.
+   - **Delete your account** removes your name, email address, and other personal details. Your matches, your ratings and their history, and your OPEN Code stay, because other players' ratings depend on them. Other players see "Private player" in place of your name. The Privacy Policy lists everything that goes and stays, under "Deleting your account".
 
    You can also email info@openpb.org and ask us to delete your account.
 
@@ -94,7 +97,7 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    The pilot stays small on purpose. We will start with a few leagues and partner platforms, and OPEN's moderators approve each one.
 
-   - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app and ask for it to be verified. Then you can upload results.
+   - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when its matches count only after the players confirm them.
    - **Apps and league platforms:** follow [Getting approved](https://partner.openpb.org/getting-approved/) in the partner docs.
 
    Joining is free.
@@ -103,18 +106,18 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    Read this before you join, and share it with your players:
 
-   > Our league is part of the OPEN pilot. OPEN is a free, open-source pickleball rating project run by volunteers.
+   > Our league or app is part of the OPEN pilot. OPEN is a free, open-source pickleball rating project run by volunteers.
    >
    > - Ratings in the pilot are demonstration ratings. They are not official OPEN ratings and shouldn't decide who can enter an event.
-   > - Match results sent to OPEN are permanent. They stay in OPEN's record even if you delete your account, and they will count when official ratings start.
+   > - Match results sent to OPEN are permanent. They stay in OPEN's record even if you delete your account, and confirmed matches will count when official ratings start.
    > - OPEN also uses match results, with names taken out, to improve its rating engine.
-   > - You must be 13 or older to have an OPEN account. You can get a copy of your data or delete your account at any time.
+   > - You need your own OPEN account for your matches to be recorded, and you must be 13 or older to have one. You can get a copy of your data or delete your account at any time.
    >
    > Read the full notice: https://github.com/openpickleball/.github/blob/main/PILOT.md
 
    ## When the board is seated
 
-   The steward must seat the first board before any OPEN rating goes live, and no later than December 31, 2027. Control of the data, the services, and the accounts then passes to the board or a legal entity it controls, as [GOVERNANCE.md](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#current-status-founding-phase) says. The board decides when ratings become official.
+   The steward must seat the first board before any OPEN rating goes live, and no later than December 31, 2027. Control of OPEN's services and accounts, and the data in them, then passes to the board or a legal entity it controls. [GOVERNANCE.md](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#current-status-founding-phase) has the full list. The board decides when ratings become official.
    ```
 
 2. `README.md`, "Shared community files" table, after the Governance row: `| [Pilot notice](PILOT.md) | What the pilot means for players, leagues, and partners before the board is seated |`
@@ -124,7 +127,9 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 ## After merge, each with the owner's approval
 
 - Post the notice in Announcements with the closing date. That starts the 30 days.
-- Open the frontend issue: policy wording (decision 3), and openpb.org saying accounts may be reset too.
+- Before the announcement, correct the status page, which says "OPEN is in a pilot".
+- Open the frontend issue: policy wording (decision 3), and openpb.org saying that accounts are reset too and that organizers can upload results today.
+- Open a backend issue to recreate the production database just before the pilot opens.
 - Comment on #63 with the policy check, saying there was no legal review.
 - #63 stays open until the outcome is recorded.
 
