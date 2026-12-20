@@ -53,6 +53,8 @@ You can also email info@openpb.org and ask us to delete your account.
 
 The pilot stays small on purpose. We will start with a few leagues and partner platforms, and OPEN's moderators approve each one.
 
+If you are interested, email info@openpb.org now, but wait until the pilot opens to create an organizer, register an app, or ask players to sign up. Anything set up earlier will be erased.
+
 - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when its matches count only after the players confirm them.
 - **Apps and league platforms:** follow [Getting approved](https://partner.openpb.org/getting-approved/) in the partner docs.
 
