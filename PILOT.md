@@ -45,7 +45,7 @@ Once the pilot opens, matches stay in OPEN's record for good. A wrong match can 
 You can do both of these in the app at any time, under Settings:
 
 - **Copy of your data** gives you a file with your profile, matches, and ratings.
-- **Delete your account** removes your name, email address, and other personal details. Your matches, your ratings and their history, and your OPEN Code stay, because other players' ratings depend on them. Other players see "Private player" in place of your name. The Privacy Policy lists everything that goes and stays, under "Deleting your account".
+- **Delete your account** removes your name, email address, and other personal details. Your matches, your ratings and their history, and your OPEN Code stay, because other players' ratings depend on them. Other players see "Deleted player" in place of your name. The Privacy Policy lists everything that goes and stays, under "Deleting your account".
 
 You can also email info@openpb.org and ask us to delete your account.
 
