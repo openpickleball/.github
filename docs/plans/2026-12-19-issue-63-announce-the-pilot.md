@@ -11,7 +11,7 @@ Domain skills: humanizer: invoke (public prose; plain language, no em dashes, no
 3. The notice states now that OPEN has no legal entity, that its policies had no legal review, and that control passes to the board. A frontend issue tracks adding this to the Privacy Policy and Terms.
 4. Commits, pushes, and pull requests are allowed on `issue-63-*` branches only.
 5. After review, the owner approved nine wording changes to the notice: the opening date and where it is posted, a definite reset, emailed comments summarized without names, what stays after deletion, confirmed matches only, what leagues need first, the handover wording, the roadmap link, and "league or app".
-6. A second review added one sentence, telling leagues and partners to wait for the opening before they set anything up. It follows from decisions 1 and 2. The owner had not seen it when it was committed, so the pull request asks for a check.
+6. Later review rounds told leagues and partners to wait for the opening before they set anything up, which follows from decisions 1 and 2, and made the trial period sentence match the partner docs. The owner had not seen these two changes when they were committed, so the pull request asks for a check.
 
 ## Facts checked on 2026-12-19
 
@@ -100,7 +100,7 @@ Branch `issue-63-governance-link`: `GOVERNANCE.md` only.
 
    If you are interested, email info@openpb.org now, but wait until the pilot opens to create an organizer, register an app, or ask players to sign up. Anything set up earlier will be erased.
 
-   - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when its matches count only after the players confirm them.
+   - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when a match counts only after a player on each team confirms it or a moderator releases it.
    - **Apps and league platforms:** follow [Getting approved](https://partner.openpb.org/getting-approved/) in the partner docs.
 
    Joining is free.
