@@ -15,6 +15,8 @@ Until the board is seated, the founder acts as interim steward. The steward:
 
 The steward must seat the first board before any OPEN rating goes live, and no later than **December 31, 2027**.
 
+Before then, the steward plans to run a small pilot in which every rating is a demonstration rating. The [pilot notice](https://github.com/openpickleball/.github/blob/main/PILOT.md) explains it.
+
 When the board is seated, control of every project asset passes to the board or a legal entity it controls. That includes the GitHub organization, domain names, the OPEN name and logo, hosted services, accounts, and funds.
 
 ### Changing this document before the board is seated
