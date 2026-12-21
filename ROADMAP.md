@@ -30,7 +30,7 @@ These need to be finished before anyone relies on an OPEN rating:
 ## Next
 
 - Stats in the partner API, so any app can show OPEN ratings, history, and stats for free
-- Organizer tools to confirm starting ratings and review flagged matches
+- Organizer tools to review flagged matches
 
 ## Later
 

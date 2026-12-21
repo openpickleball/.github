@@ -18,7 +18,7 @@ We are building:
 - **A results API** for platforms, clubs, and tournaments to submit matches
 - **A ratings and stats API** so any app can show OPEN ratings, history, and stats for free
 - **A public app** on web, Android, and iOS with player profiles, clubs, rankings, match history, data export, and a clear explanation of how each rating was calculated
-- **Organizer tools** to upload results, confirm starting ratings, and review flagged matches
+- **Organizer tools** to upload results and review flagged matches
 
 ## Why it exists
 
