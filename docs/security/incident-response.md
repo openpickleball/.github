@@ -17,7 +17,7 @@ The person leading can ask maintainers or outside experts for help. Anyone broug
 | Medium | A weakness that exposes little data or needs unusual conditions to use, such as an attacker who already holds a victim's session. | 90 days |
 | Low | A hardening gap with no direct way to harm players, accounts, or ratings. | Best effort |
 
-Fix targets count from the day the report arrives, the same day the disclosure window starts, or from the day OPEN finds the problem itself if nobody reported it. These are the targets the [security policy](../../SECURITY.md#what-to-expect) says we aim for.
+Fix targets count from the day the report arrives, the same day the disclosure window starts, or from the day OPEN finds the problem itself if nobody reported it. If a problem rated Medium or higher is publicly known before the fix ships, aim to ship the fix within 60 days of the day it became public, or by its target if that comes sooner. These are the targets the [security policy](../../SECURITY.md#what-to-expect) says we aim for.
 
 ## Keep it private
 

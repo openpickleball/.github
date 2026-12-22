@@ -41,6 +41,8 @@ When we assess a report, we set its severity. We aim to fix it within:
 
 Each target counts from the day we receive the report.
 
+If a problem rated medium or higher is publicly known before we've fixed it, we aim to ship the fix within 60 days of the day it became public. If its target in the table comes sooner, that target still applies.
+
 Once a problem is fixed, we announce it: a vulnerability in OPEN code in a GitHub security advisory on the affected repository, and any other problem in a public summary. Either way, we credit you unless you'd prefer to stay anonymous.
 
 ## Disclosure
