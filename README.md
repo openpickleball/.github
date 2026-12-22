@@ -28,6 +28,7 @@ GitHub uses the community files here as defaults for any repository in the organ
 | [Mission charter](CHARTER.md) | The terms OPEN is built on |
 | [Governance](GOVERNANCE.md) | How decisions are made |
 | [Pilot notice](PILOT.md) | What the pilot means for players, leagues, and partners before the board is seated |
+| [Expense ledger](LEDGER.md) | What it costs to run OPEN, and who pays for it |
 | [Roadmap](ROADMAP.md) | Priorities across the project |
 | [Contributing guide](CONTRIBUTING.md) | How to take part |
 | [Code of Conduct](CODE_OF_CONDUCT.md) | How we treat each other |
