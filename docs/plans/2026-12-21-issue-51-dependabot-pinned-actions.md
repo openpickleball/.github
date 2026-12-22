@@ -1,6 +1,8 @@
 # Plan: Add Dependabot for the pinned actions in this repository (issue #51)
 
-Risk tier: Medium. One new configuration file that adds behavior and changes nothing that runs today. Raised from Low because a unit test cannot exercise Dependabot. The weekly schedule belongs to Dependabot, which can only propose pull requests, so this is not treated as a scheduled job of ours. The issue itself fixes the design (ecosystem, schedule, grouping, directories, no Python), so this plan adds only the exact text.
+Risk tier: Medium. One new configuration file that adds behavior and changes nothing that runs today. Raised from Low because a unit test cannot exercise Dependabot. The weekly schedule belongs to Dependabot, which can only propose pull requests, so this is not treated as a scheduled job of ours. 
+
+Approval: Brad approved this plan on 2026-12-21, as option 2 of the [question on the issue](https://github.com/openpickleball/.github/issues/51#issuecomment-7932831823): the actions entry as posted, plus a weekly `uv` entry for `/stale_prs` grouped the same way. The approval includes a dry run with the Dependabot CLI in Docker on a scratch copy, without his GitHub token.
 
 Domain skills: humanizer: invoke (comments in a public file; plain language, no em dashes, no emojis). django, django-ninja-api, django-allauth, django-celery, python-fastapi, react, react-native, expo, frontend-design, dataviz, claude-api, brevo: not applicable because the change is one Dependabot configuration file.
 
@@ -11,14 +13,16 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
 - `actions/pull-request-check/action.yml` uses no third-party action today, so that entry finds nothing to update yet.
 - Outdated now: `actions/create-github-app-token` v3.4.0 (latest v3.5.0), `astral-sh/setup-uv` v10.4.1 (v10.4.2), and `ossf/scorecard-action` v2.5.0 (v2.6.0).
 - Dependabot's pull requests can pass the required checks. `sign-off`: its commits end with `Signed-off-by: dependabot[bot] <support@github.com>`, which passed the same check in rating-spec#11 and brand-assets#7. `check`: `scripts/check_pull_request.py` exempts pull requests opened by `dependabot[bot]`, and a test covers it.
-- `main` needs a code owner's approval for `.github/workflows/` and `actions/`, so Dependabot's pull requests wait for a person.
+- `stale_prs/` was added on 2026-12-02, after the issue was written. It has third-party Python packages and a `uv.lock`. The issue's reason for skipping Python covers only `scripts/`, which still uses the standard library alone.
+- Grouped `uv` pull requests pass the same checks: backend#681 and partner-docs#40 each passed `sign-off` and `pull-request / check`. Here, the `stale-prs` job in `.github/workflows/scripts.yml` also lints and tests `stale_prs/` with the updated `uv.lock`.
+- `main` needs a code owner's approval for `.github/workflows/` and `actions/`, so Dependabot's action updates wait for a person.
 
 ## Acceptance criteria
 
 1. `.github/dependabot.yml` has one `github-actions` entry, weekly, with minor and patch updates grouped.
 2. The entry covers `.github/workflows/` and every composite action under `actions/`.
-3. No Python ecosystem is configured.
-4. Dependabot reads the file's settings and proposes an update for an outdated pinned action, both in a workflow and in a composite action.
+3. One `uv` entry covers `/stale_prs`, weekly, with minor and patch updates grouped. No Python entry covers `scripts/`.
+4. With these settings, Dependabot proposes updates for an outdated pinned action, both in a workflow and in a composite action, and for an outdated package in `stale_prs/`.
 5. After merge: Dependabot opens its first update pull request, and the next Scorecard run shows Dependency-Update-Tool 10. Neither can be shown before the merge.
 
 ## Files that change
@@ -32,11 +36,11 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
 
    ```yaml
    # SPDX-License-Identifier: Apache-2.0
-   # Weekly update pull requests for the actions this repository uses, which
-   # are pinned to commit SHAs. Minor and patch updates come grouped. Major
-   # updates come one per pull request.
+   # Weekly update pull requests, with minor and patch updates grouped.
+   # Major updates come one per pull request.
    version: 2
    updates:
+     # The actions this repository uses, pinned to commit SHAs.
      - package-ecosystem: github-actions
        # "/" covers .github/workflows. It does not cover the composite actions.
        directories: ["/", "/actions/*"]
@@ -44,6 +48,15 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
          interval: weekly
        groups:
          actions-minor-and-patch:
+           update-types: [minor, patch]
+
+     # The stale pull request tool. scripts/ uses only the standard library.
+     - package-ecosystem: uv
+       directory: /stale_prs
+       schedule:
+         interval: weekly
+       groups:
+         python-minor-and-patch:
            update-types: [minor, patch]
    ```
 
@@ -57,7 +70,6 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
 ## Not doing
 
 - Updating the outdated pins by hand. Leaving them lets Dependabot's first pull request prove the setup.
-- A `uv` entry for `stale_prs/`, which has third-party dependencies and was added after the issue was written. The issue says to skip Python, so the pull request reports this instead.
 - Any change to repository settings or the changelog (which lists only changes to the shared checks).
 
 ## Proof
@@ -65,5 +77,5 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
 No test file is added: nothing in this repository runs the configuration.
 
 - Criteria 1 and 3: read the file, and `uvx check-jsonschema --builtin-schema vendor.dependabot .github/dependabot.yml`.
-- Criteria 2 and 4, live drive: run the official Dependabot CLI (github.com/dependabot/cli) in Docker with these directories and this group against a scratch copy of the repository. The copy also gets an outdated pin in `actions/pull-request-check/action.yml`. The output must propose updates in both places. Also run it with `/` alone, which must miss the composite action.
+- Criteria 2 and 4, live drive: run the official Dependabot CLI (github.com/dependabot/cli) in Docker with these directories and this group against a scratch copy of the repository. The copy also gets an outdated pin in `actions/pull-request-check/action.yml`. The output must propose updates in both places. Also run it with `/` alone, which must miss the composite action. Then run it for `uv` with `/stale_prs` and its group, which must propose any minor or patch update that is out and change nothing outside `stale_prs/`. In the scratch copy, run the `stale_prs` lint and tests with the proposed files.
 - Gate: the commands in `.github/workflows/scripts.yml`.
