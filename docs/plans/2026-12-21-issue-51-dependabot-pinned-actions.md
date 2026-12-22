@@ -28,6 +28,7 @@ Domain skills: humanizer: invoke (comments in a public file; plain language, no 
 ## Files that change
 
 - `.github/dependabot.yml` (new)
+- `docs/security/threat-model.md`: one sentence in "Supply chain", because that page asks to be updated when a control is added. Added after review.
 - This plan.
 
 ## Order of work
