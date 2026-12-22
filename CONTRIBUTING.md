@@ -146,7 +146,7 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 | `.github` (the shared `commit-message` hook and the reusable `pull-request` workflow) | Semantic Versioning (see below) | `CHANGELOG.md` and a GitHub release |
 | `rating-spec` | The spec's own Semantic Versioning, in its README | `CHANGELOG.md`, with the RFC that approved each version |
 | `backend` | `X.Y.Z` numbers (for example `0.2.0`). What may change for partners is set by the [partner API versioning policy](https://github.com/openpickleball/backend/blob/main/docs/adr/0121-partner-api-versioning-and-deprecation.md), not by the number | GitHub releases with generated notes |
-| `clients` (nothing published yet) | The same version as the backend release it was built from ([ADR 0142](https://github.com/openpickleball/backend/blob/main/docs/adr/0142-generated-partner-clients.md)) | GitHub releases, and the packages on PyPI and npm |
+| `clients` | The same version as the backend release it was built from ([ADR 0142](https://github.com/openpickleball/backend/blob/main/docs/adr/0142-generated-partner-clients.md)) | GitHub releases, and the packages on PyPI and npm |
 | `frontend` | Calendar versions, `YYYY.MM.N` (for example `2026.12.0` for the first release in December 2026) | GitHub releases with generated notes |
 | `developers`, `evaluation`, and `brand-assets` | Not versioned. `main` is the current version. | None |
 
