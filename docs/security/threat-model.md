@@ -61,7 +61,7 @@ A compromised dependency, GitHub Action, or workflow.
 - Changes to the charter, GOVERNANCE.md, CODEOWNERS, FUNDING.yml, SECURITY.md, `.pre-commit-hooks.yaml`, the organization profile, and this repository's workflows, actions, and scripts need a code owner's review ([Reviewing the charter and governance files](../../GOVERNANCE.md#reviewing-the-charter-and-governance-files)).
 - Pull requests check each commit for a DCO sign-off in every repository except [status](https://github.com/openpickleball/status), and OpenSSF Scorecard reviews the security practices of every repository except [clients](https://github.com/openpickleball/clients), [partner-docs](https://github.com/openpickleball/partner-docs), and [status](https://github.com/openpickleball/status).
 - GitHub secret scanning for known provider patterns is on for every repository.
-- This repository's workflows pin each GitHub Action to a commit SHA.
+- This repository's workflows pin each GitHub Action to a commit SHA. Dependabot proposes updates to those actions, and to the Python packages in `stale_prs/`, every week.
 - In backend, Dependabot proposes updates to Python dependencies, Actions, and base images every week, and an audit workflow checks the locked dependencies for known vulnerabilities on every pull request and every week.
 
 ## Known gaps
