@@ -18,7 +18,7 @@ We are building:
 - **A results API** for platforms, clubs, and tournaments to submit matches
 - **A ratings and stats API** so any app can show OPEN ratings, history, and stats for free
 - **A public app** on web, Android, and iOS with player profiles, clubs, rankings, match history, data export, and a clear explanation of how each rating was calculated
-- **Organizer tools** to upload results, confirm starting ratings, and review flagged matches
+- **Organizer tools** to upload results and review flagged matches
 
 ## Why it exists
 
@@ -65,10 +65,10 @@ Players never pay. Our money rules are simple:
 1. Ratings are free forever, with no paid tiers or premium features.
 2. Players are never asked for money, in the app or at events.
 3. Support comes with no strings attached. Donors, grant makers, and sponsors get no say over ratings.
-4. Every dollar in and out is published.
+4. Every dollar in and out will be published.
 5. No advertisements.
 
-Open Source Collective, our fiscal host, holds our funds, and every transaction is public on [our Open Collective page](https://opencollective.com/open-pickleball). The [expense policy](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#funds) says what the money can pay for and how each expense is approved.
+We don't have a fiscal host yet, so we hold no funds and accept none. Open Source Collective, a nonprofit fiscal host, declined our first application, and we're applying again. Once we have a fiscal host, every dollar in and out will be published. The [expense policy](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#funds) says what the money can pay for and how each expense is approved.
 
 ## Repositories
 
@@ -79,8 +79,10 @@ Open Source Collective, our fiscal host, holds our funds, and every transaction 
 | [backend](https://github.com/openpickleball/backend) | Backend services and APIs |
 | [frontend](https://github.com/openpickleball/frontend) | The public app |
 | [developers](https://github.com/openpickleball/developers) | The developer site at [dev.openpb.org](https://dev.openpb.org) |
+| [partner-docs](https://github.com/openpickleball/partner-docs) | The partner docs site at [partner.openpb.org](https://partner.openpb.org) |
+| [status](https://github.com/openpickleball/status) | The public status page at [status.openpb.org](https://status.openpb.org) |
 | [evaluation](https://github.com/openpickleball/evaluation) | The published evaluation of the reference engine: methodology, results, and the pre-registered test |
-| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, typography, and the brand guidelines |
+| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, and typography (brand guidelines are not yet published) |
 | [.github](https://github.com/openpickleball/.github) | This organization profile and shared community files |
 
 More repositories will be listed here as they are published. You can also browse [everything in the organization](https://github.com/openpickleball?tab=repositories).

@@ -138,6 +138,30 @@ color = "c5def5"
 description = "Found while working another issue"
 aliases = []
 
+[[label]]
+name = "stale"
+color = "ededed"
+description = "No recent activity; closes soon unless updated"
+aliases = []
+
+[[label]]
+name = "pinned"
+color = "0052cc"
+description = "Kept open on purpose; never marked stale"
+aliases = []
+
+[[label]]
+name = "work-in-progress"
+color = "fef2c0"
+description = "Still being worked on; never marked stale"
+aliases = []
+
+[[label]]
+name = "security"
+color = "b60205"
+description = "Security fix or hardening"
+aliases = []
+
 # Community
 
 [[label]]

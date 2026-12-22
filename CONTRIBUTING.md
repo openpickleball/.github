@@ -145,7 +145,9 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 | `engine` | [Semantic Versioning](https://semver.org/), with the stability promise in its README | `CHANGELOG.md`, a GitHub release, and the package on PyPI |
 | `.github` (the shared `commit-message` hook and the reusable `pull-request` workflow) | Semantic Versioning (see below) | `CHANGELOG.md` and a GitHub release |
 | `rating-spec` | The spec's own Semantic Versioning, in its README | `CHANGELOG.md`, with the RFC that approved each version |
-| `backend` and `frontend` | Calendar versions, `YYYY.MM.N` (for example `2026.12.0` for the first release in December 2026) | GitHub releases with generated notes |
+| `backend` | `X.Y.Z` numbers (for example `0.2.0`). What may change for partners is set by the [partner API versioning policy](https://github.com/openpickleball/backend/blob/main/docs/adr/0121-partner-api-versioning-and-deprecation.md), not by the number | GitHub releases with generated notes |
+| `clients` | The same version as the backend release it was built from ([ADR 0142](https://github.com/openpickleball/backend/blob/main/docs/adr/0142-generated-partner-clients.md)) | GitHub releases, and the packages on PyPI and npm |
+| `frontend` | Calendar versions, `YYYY.MM.N` (for example `2026.12.0` for the first release in December 2026) | GitHub releases with generated notes |
 | `developers`, `evaluation`, and `brand-assets` | Not versioned. `main` is the current version. | None |
 
 - **Tags.** A release is a tag named `v` plus the version, such as `v1.2.0` or `v2026.12.0`. A tag never moves and is never deleted. Fixing a release means cutting a new one.
@@ -156,7 +158,7 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 
 ## Becoming a maintainer
 
-You don't need to join the GitHub organization to contribute, and there is no application. After your first merged pull request, a maintainer invites you to the organization's `contributors` team. Sustained contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public. Members with no activity for 90 days are removed, and can return the same way. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles).
+You don't need to join the GitHub organization to contribute, and there is no application. After your first merged pull request, a maintainer invites you to the organization's `contributors` team. Sustained contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public. Members with no activity for 90 days are removed from the organization, and can return the same way, with their next merged pull request. Removal never takes anyone off the contributor list. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles).
 
 ## Licensing of contributions
 

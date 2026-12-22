@@ -46,7 +46,7 @@ We agree to restrict the following behaviors in our community. Instances, threat
 
 Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a code of conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
 
-When an incident does occur, it is important to report it promptly. To report a possible violation, please email **info@openpb.org** and describe what happened, when, and who was involved.
+When an incident does occur, it is important to report it promptly. To report a possible violation, please email **conduct@openpb.org** and describe what happened, when, and who was involved.
 
 **Who the Community Moderators are.** Until the governing board is seated, the founding steward is the only Community Moderator. After that, the board appoints the Community Moderators and lists them publicly. See [GOVERNANCE.md](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md).
 

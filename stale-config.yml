@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: Apache-2.0
+# Settings for the stale pull request workflow (.github/workflows/stale-prs.yml).
+# Every option is described in stale_prs/README.md.
+
+# Run settings: these apply to the whole run.
+org: openpickleball
+# Log what would happen and change nothing. Set to false to go live.
+dry_run: true
+# Safety limit: at most this many pull requests are warned, closed, or
+# un-staled in one run. The rest wait for the next run.
+max_actions_per_run: 25
+# Repositories never scanned (archived repositories and forks are always skipped).
+exclude_repos: []
+
+# Pull request settings: the defaults for every repository.
+days_until_stale: 30
+days_until_close: 14
+stale_label: stale
+exempt_labels:
+  - pinned
+  - security
+  - work-in-progress
+  - status:blocked
+skip_drafts: true
+skip_milestones: true
+exempt_authors:
+  - dependabot
+  - renovate
+# Activity by bots (CI, Dependabot, coverage reports) doesn't keep a pull request open.
+ignore_bot_activity: true
+# Other accounts whose activity doesn't count.
+ignored_actors: []
+
+# Placeholders: {author} {days_until_stale} {days_until_close} {close_date}
+# {stale_label} {org} {repo} {number}. Write {{ and }} for literal braces.
+warning_comment: |
+  Thanks for this pull request, @{author}! It has had no activity for {days_until_stale} days, so we've marked it `{stale_label}`.
+
+  If nothing happens in the next {days_until_close} days, it will be closed on {close_date}. Any comment or push will keep it open, and so will removing the `{stale_label}` label.
+
+close_comment: |
+  Thanks again for this pull request, @{author}. It had no activity for {days_until_close} days after it was marked `{stale_label}`, so we're closing it to keep the list of open work current.
+
+  Your branch has not been deleted. You can reopen this pull request at any time, and we'd be glad to see it back.
+
+# Per-repository overrides. Any pull request setting above can be set here.
+repos: {}
+#  backend:
+#    days_until_stale: 60
+#    exempt_labels: [pinned, security, work-in-progress, status:blocked, needs-decision]

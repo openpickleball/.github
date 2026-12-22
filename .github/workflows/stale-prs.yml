@@ -1,0 +1,70 @@
+# SPDX-License-Identifier: Apache-2.0
+# Warns about, then closes, inactive pull requests in every OPEN repository.
+# Settings live in stale-config.yml; setup and options in stale_prs/README.md.
+# It acts as a GitHub App (secrets STALE_APP_ID and STALE_APP_PRIVATE_KEY),
+# so its token reaches every repository the App is installed on and nothing
+# else, and this workflow's own GITHUB_TOKEN stays read-only.
+name: Stale pull requests
+
+on:
+  schedule:
+    - cron: "23 14 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: log what would happen and change nothing"
+        type: choice
+        options: ["true", "false"]
+        default: "true"
+      repo:
+        description: "Only this repository (name without the org; empty for all)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stale-prs
+  cancel-in-progress: false
+
+jobs:
+  stale:
+    name: Manage stale pull requests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Create App token
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.STALE_APP_ID }}
+          private-key: ${{ secrets.STALE_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          permission-pull-requests: write
+          permission-issues: write
+          permission-metadata: read
+
+      - uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+
+      - name: Run
+        env:
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          STALE_BOT_LOGIN: ${{ steps.app.outputs.app-slug }}
+          # A scheduled run has no inputs, so the config's dry_run decides.
+          DRY_RUN: ${{ inputs.dry_run }}
+          ONLY_REPO: ${{ inputs.repo }}
+        run: |
+          args=(--config stale-config.yml --summary "$GITHUB_STEP_SUMMARY")
+          case "$DRY_RUN" in
+            true) args+=(--dry-run) ;;
+            false) args+=(--live) ;;
+          esac
+          if [ -n "$ONLY_REPO" ]; then
+            args+=(--repo "$ONLY_REPO")
+          fi
+          uv run --project stale_prs --frozen python -m stale_prs "${args[@]}"
