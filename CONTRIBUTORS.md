@@ -7,6 +7,9 @@ Thank you to everyone who has helped build OPEN. This list covers every OPEN rep
 | [@GeoBradDev](https://github.com/GeoBradDev) | Founder and interim steward. Work across all repositories. |
 | [@ccirrincione](https://github.com/ccirrincione) | Frontend work. Backup owner of the GitHub organization. |
 | [@Mr-Neutr0n](https://github.com/Mr-Neutr0n) | Backend: exporting the OpenAPI schema and checking it in CI ([backend #200](https://github.com/openpickleball/backend/pull/200), reworked in [#201](https://github.com/openpickleball/backend/pull/201)). |
+| [@Mugunth007](https://github.com/Mugunth007) | Backend: making an email task test pass in any order ([backend #329](https://github.com/openpickleball/backend/pull/329)). |
+| [@sahil-kumar11](https://github.com/sahil-kumar11) | Frontend: making error page titles match the rest of the app ([frontend #374](https://github.com/openpickleball/frontend/pull/374)). |
+| [@Tushar-Thakur01](https://github.com/Tushar-Thakur01) | Backend: caching rating lookups ([backend #361](https://github.com/openpickleball/backend/pull/361), reworked in [#510](https://github.com/openpickleball/backend/pull/510)). |
 
 ## How to be added or removed
 
