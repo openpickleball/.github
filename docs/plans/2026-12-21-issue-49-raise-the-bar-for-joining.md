@@ -63,11 +63,11 @@ One commit covers steps 1 to 6, so the rule and the files that repeat it never d
 
 3. `GOVERNANCE.md`, Inactive members. Replace the second sentence, and keep the rest:
 
-   > If you step away and are removed from the organization, a maintainer can nominate you again once you're contributing, the same way as the first time. Your earlier contributions count, and there is no application.
+   > If you step away and are removed from the organization, a maintainer can nominate you once you're contributing again, the same way as a new member. Your earlier contributions count, and there is no application.
 
 4. `CONTRIBUTING.md`, Becoming a maintainer. Replace the paragraph with:
 
-   > You don't need to join the GitHub organization to contribute, and there is no application. After sustained contribution, a maintainer can nominate you, in a public issue, for the organization's `contributors` team. A second maintainer has to agree, and you need two-factor authentication on your GitHub account. Continued contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public too. Members with no activity for 90 days are removed from the organization, and can return through a new nomination once they're contributing again. Removal never takes anyone off the contributor list. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles) for the details.
+   > You don't need to join the GitHub organization to contribute, and there is no application. After sustained contribution, a maintainer can nominate you, in a public issue, for the organization's `contributors` team. A second maintainer has to agree (during the founding phase, the steward's agreement is enough), and you need two-factor authentication on your GitHub account. Continued contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public too. Members with no activity for 90 days are removed from the organization, and can return through a new nomination once they're contributing again. Removal never takes anyone off the contributor list. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles) for the details.
 
 5. `.github/workflows/admin-reminders.yml`, two checklist items:
 
@@ -82,6 +82,15 @@ One commit covers steps 1 to 6, so the rule and the files that repeat it never d
 - Two-factor status could leak through the public nomination. The rule says it isn't discussed there.
 - #52 and #67 may also edit `GOVERNANCE.md`, so whichever merges later may need an update.
 - The January reminder may open with the old wording if this hasn't merged.
+
+## Changes after review
+
+Review found two sentences that didn't match the rule. Neither fix changes an approved decision.
+
+- `CONTRIBUTING.md` (step 4) said a second maintainer has to agree, without the founding phase exception in `GOVERNANCE.md`. It now says the steward's agreement is enough during the founding phase.
+- `GOVERNANCE.md`, Inactive members (step 3), said people return "the same way as the first time". For people who joined under the old rule, that pointed to the old path. It now says "the same way as a new member".
+
+Review also raised gaps in the approved wording that need Brad's decision. They are listed in the pull request and not changed here.
 
 ## Proof
 

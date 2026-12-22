@@ -133,7 +133,7 @@ People who joined before this rule keep their membership. The rule on inactive m
 
 ### Inactive members
 
-You can always come back. If you step away and are removed from the organization, a maintainer can nominate you again once you're contributing, the same way as the first time. Your earlier contributions count, and there is no application. Removal never takes anyone off the [contributor list](https://github.com/openpickleball/.github/blob/main/CONTRIBUTORS.md): credit for past work is permanent.
+You can always come back. If you step away and are removed from the organization, a maintainer can nominate you once you're contributing again, the same way as a new member. Your earlier contributions count, and there is no application. Removal never takes anyone off the [contributor list](https://github.com/openpickleball/.github/blob/main/CONTRIBUTORS.md): credit for past work is permanent.
 
 Organization members with no activity in any OPEN repository for 90 days are removed from the organization. Activity means commits, pull requests, issues, reviews, or comments. Removal is routine housekeeping, not a judgment, and helping a few times a year is welcome. This rule is separate from the six-month emeritus rule for maintainers. Owners are exempt, because the backup owner is often inactive by design.
 
