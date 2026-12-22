@@ -31,7 +31,7 @@ Against the backend's `main` (ed35cadf) and v0.2.0, the release production runs 
 4. The page no longer calls backend#103 open, and says what is still left of that gap.
 5. The asset list covers what the backend holds now, including profile pictures and data export files.
 6. Every other statement matches the backend's `main` and the service as it runs.
-7. No detail of an open, unfixed vulnerability is added. Every limit named is already public in an ADR.
+7. No detail of an open, unfixed vulnerability is added. Every limit named is already public in an ADR or GOVERNANCE.md.
 8. No em dashes or emojis, and every link works.
 
 ## Files that change
@@ -68,7 +68,7 @@ All edits are in `docs/security/threat-model.md`. `ADR` stands for `https://gith
    - Dates: "A match dated outside its event, or played more than 30 days ago, is refused ([ADR 0052], [ADR 0133]), and an implausible number of matches for one player in a day is flagged ([ADR 0052])."
    - Audit log: add "The app runs as a database user that doesn't own the table and can only read and add rows ([ADR 0087])."
 4. **Data leaks.**
-   - Replace the first bullet, which said "legal name": "The first and last name, birth year and month, gender division, and two-factor secrets are encrypted in the player and two-factor records. Staff can open those encrypted player fields only through a deliberate reveal that is recorded in the audit log. The display name, which can be the player's full name, is not encrypted ([ADR 0046])."
+   - Replace the first bullet, which said "legal name": "The first and last name, birth year and month, gender division, and two-factor secrets are encrypted in the player and two-factor records. The staff admin hides those player fields until someone uses a deliberate reveal, which is recorded in the audit log. The display name, which can be the player's full name, is not encrypted ([ADR 0046])."
    - New bullet: "A data export is stored encrypted. Its download link works once, only for the signed-in player it belongs to, and expires after 24 hours ([ADR 0051])."
    - New bullet: "Profile pictures are kept in private storage, and OPEN checks who may see a picture each time it is requested. Location and camera details are removed on upload ([ADR 0107])."
    - Throttles: "API throttling limits how many requests one signed-in account or one partner app can make. Public operations, such as service status and the rating card, are limited per IP address ([ADR 0030], [ADR 0140])."
