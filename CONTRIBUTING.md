@@ -158,7 +158,7 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 
 ## Becoming a maintainer
 
-You don't need to join the GitHub organization to contribute, and there is no application. After sustained contribution, a maintainer can nominate you, in a public issue, for the organization's `contributors` team. A second maintainer has to agree (during the founding phase, the steward's agreement is enough), and you need two-factor authentication on your GitHub account. Continued contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public too. Members with no activity for 90 days are removed from the organization, and can return through a new nomination once they're contributing again. Removal never takes anyone off the contributor list. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles) for the details.
+You don't need to join the GitHub organization to contribute, and there is no application. After your first merged pull request, a maintainer invites you to the organization's `contributors` team. Sustained contribution can earn a role team with write access, and later a maintainer role. Existing maintainers nominate people for both in public. Members with no activity for 90 days are removed from the organization, and can return the same way, with their next merged pull request. Removal never takes anyone off the contributor list. See [contributor roles](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#contributor-roles).
 
 ## Licensing of contributions
 

@@ -43,6 +43,10 @@ while IFS=$'\t' read -r login; do
     status="INACTIVE"
     inactive=$((inactive + 1))
   fi
+  # merged counts all time: membership is earned with a first merged pull request.
+  if (( merged == 0 )) && [[ "$role" != "admin" ]]; then
+    status="${status}, no merged PR"
+  fi
   printf '%-24s %-7s %8s %8s %8s %8s %8s %8s  %s\n' \
     "$login" "$role" "$commits" "$prs" "$merged" "$issues" "$reviews" "$comments" "$status"
 done < <(gh api --paginate "orgs/${org}/members" --jq '.[].login')
