@@ -109,7 +109,7 @@ You don't need to join the GitHub organization to take part in OPEN. There is no
 | Role | What they can do | How someone gets the role |
 | --- | --- | --- |
 | Contributor | Open issues, join discussions, and submit pull requests | By taking part. No permissions are needed. |
-| Organization member | Belongs to the `contributors` team, with triage access: label, assign, and close issues and pull requests | A maintainer invites them after their first merged pull request |
+| Organization member | Belongs to the `contributors` team, with triage access: label, assign, and close issues and pull requests | A maintainer nominates them in a public issue, based on sustained contribution (see [Joining the organization](#joining-the-organization)), and a second maintainer agrees |
 | Role team member | Belongs to a role team (`backend`, `frontend`, `algorithm`, or `devops`), with write access to that team's repositories | A maintainer nominates them in a public issue, based on sustained, good-faith contribution, and a majority of the relevant repository's maintainers agree |
 | Maintainer | Belongs to the `maintainers` team. Reviews and merges changes, and nominates new members and maintainers | An existing maintainer nominates them in a public issue, based on sustained, good-faith contribution, and a majority of the repository's maintainers agree |
 | Owner | Administers the GitHub organization and acts on the board's decisions | Chosen by the board from maintainers with a proven track record. The backup owner need not be a maintainer, and during the founding phase the steward appoints them. See [Administrative access](#administrative-access). |
@@ -117,9 +117,23 @@ You don't need to join the GitHub organization to take part in OPEN. There is no
 
 During the founding phase, the steward may directly appoint the first maintainers of a repository that has no maintainers other than the steward. Each appointment must be recorded in a public issue.
 
+### Joining the organization
+
+A maintainer nominates a contributor in a public issue after sustained contribution over at least a month. Examples are several merged pull requests, or regular, useful participation in issues and reviews. The maintainers judge whether the contribution is enough.
+
+During the founding phase, the steward can nominate someone too, even if the steward isn't a maintainer.
+
+Before opening the issue, the person nominating asks the contributor in private whether they want to join, and whether two-factor authentication is on for their GitHub account.
+
+A second maintainer agrees in the issue. During the founding phase, the steward's agreement is enough, even for someone the steward nominated.
+
+Everyone in the organization must have two-factor authentication on, however and whenever they joined. Nobody's two-factor status is discussed in public.
+
+People who joined before this rule keep their membership. The rule on inactive members still applies to them. Anyone who hadn't joined by then follows this rule, even if they already had a merged pull request.
+
 ### Inactive members
 
-You can always come back. If you step away and are removed from the organization, your next merged pull request brings you back through the same path as the first time, with no application. Removal never takes anyone off the [contributor list](https://github.com/openpickleball/.github/blob/main/CONTRIBUTORS.md): credit for past work is permanent.
+You can always come back to contributing. If you step away and are removed from the organization, a maintainer can nominate you once you're contributing again, the same way as a new member. Your earlier contributions count, and there is no application. Removal never takes anyone off the [contributor list](https://github.com/openpickleball/.github/blob/main/CONTRIBUTORS.md): credit for past work is permanent.
 
 Organization members with no activity in any OPEN repository for 90 days are removed from the organization. Activity means commits, pull requests, issues, reviews, or comments. Removal is routine housekeeping, not a judgment, and helping a few times a year is welcome. This rule is separate from the six-month emeritus rule for maintainers. Owners are exempt, because the backup owner is often inactive by design.
 
