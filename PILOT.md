@@ -1,20 +1,20 @@
 # The OPEN pilot
 
-OPEN plans to run a small pilot: a few real leagues and partner platforms will send in real match results before OPEN's governing board is seated. This notice explains what that means for your data, so that you can comment before it starts.
+The OPEN pilot is launching in January 2027. It will be small: a few real leagues and partner platforms will send in real match results before OPEN's governing board is seated. This notice explains what that means for your data, so that you can comment before it starts.
 
 **The short version:**
 
-- Every rating in the pilot is a demonstration rating, not an official OPEN rating.
+- Every rating in the pilot is a pilot rating, not an official OPEN rating. It is for testing and can change.
 - Matches recorded in the pilot are permanent. They stay even if you delete your account.
 - OPEN is run by volunteers. It has no money, no legal entity, and no lawyer.
 
 ## When it starts
 
-Comments are open for 30 days from the day this notice is announced in [GitHub Discussions](https://github.com/openpickleball/.github/discussions/categories/announcements). The announcement gives the closing date. Reply there, or email info@openpb.org if you would rather not comment in public. Please keep real player names, contact details, and match histories out of public posts.
+The OPEN pilot is launching in January 2027. Comments on this notice are open for 30 days, until January 19, 2027. Reply to the [announcement](https://github.com/orgs/openpickleball/discussions/72), or email info@openpb.org if you would rather not comment in public. Please keep real player names, contact details, and match histories out of public posts.
 
-After that, the steward records what people said and what changed on [issue #63](https://github.com/openpickleball/.github/issues/63). Comments sent by email are summarized without names. The pilot opens only after that, and no league or partner platform sends in real matches before it does.
+After comments close, the steward records what people said and what changed on [issue #63](https://github.com/openpickleball/.github/issues/63). Comments sent by email are summarized without names. The pilot opens only after that, and no league or partner platform sends in real matches before it does.
 
-We will post the opening date in the same Announcements category and on issue #63. Until then, nothing you record is permanent.
+We will post the exact opening date in [Announcements](https://github.com/openpickleball/.github/discussions/categories/announcements) and on issue #63. Until the pilot opens, nothing you record is permanent.
 
 You can already sign up at [app.openpb.org](https://app.openpb.org). OPEN will erase everything recorded before the pilot opens, accounts included, so you will need to sign up again.
 
@@ -24,15 +24,15 @@ The founder runs the pilot as OPEN's [interim steward](https://github.com/openpi
 
 Volunteers wrote the Privacy Policy and the [Terms of Service](https://openpb.org/terms/). No lawyer has reviewed them.
 
-## Ratings are demonstrations
+## Pilot ratings are not official
 
-Every rating you see in the pilot is a demonstration rating. It may be wrong, and it may change a lot. Please don't use one to decide who can enter an event.
+Every rating you see in the pilot is a pilot rating. It is for testing. It may be wrong, and it may change a lot. Please don't use one to decide who can enter an event.
 
-Ratings stay demonstrations at least until the rating engine has been tuned on enough real matches and the governing board has approved official ratings. The [roadmap](https://github.com/openpickleball/.github/blob/main/ROADMAP.md#required-before-ratings-go-live) lists what else has to be finished first. The steward can't declare a rating official.
+Ratings stay pilot ratings at least until the rating engine has been tuned on enough real matches and the governing board has approved official ratings. The [roadmap](https://github.com/openpickleball/.github/blob/main/ROADMAP.md#required-before-ratings-go-live) lists what else has to be finished first. The steward can't declare a rating official.
 
 ## How matches are used
 
-Pilot matches are used to calculate the demonstration ratings and to test and improve the rating engine. Volunteers approved by OPEN do that work on copies with names, OPEN Codes, places, events, and clubs taken out, and with the dates moved. Someone who knows a match well might still recognize it, so OPEN treats each copy as personal data and never publishes it.
+Pilot matches are used to calculate the pilot ratings and to test and improve the rating engine. Volunteers approved by OPEN do that work on copies with names, OPEN Codes, places, events, and clubs taken out, and with the dates moved. Someone who knows a match well might still recognize it, so OPEN treats each copy as personal data and never publishes it.
 
 These copies include matches of players aged 13 to 17 and of players who have deleted their accounts. You can't opt out yet. The Privacy Policy has the details under "Improving the rating engine".
 
@@ -66,7 +66,7 @@ Read this before you join, and share it with your players:
 
 > Our league or app is part of the OPEN pilot. OPEN is a free, open-source pickleball rating project run by volunteers.
 >
-> - Ratings in the pilot are demonstration ratings. They are not official OPEN ratings and shouldn't decide who can enter an event.
+> - Ratings in the pilot are pilot ratings. They are for testing and can change. They are not official OPEN ratings and shouldn't decide who can enter an event.
 > - Match results sent to OPEN are permanent. They stay in OPEN's record even if you delete your account, and confirmed matches will count when official ratings start.
 > - OPEN also uses match results, with names taken out, to improve its rating engine.
 > - You need your own OPEN account for your matches to be recorded, and you must be 13 or older to have one. You can get a copy of your data or delete your account at any time.
