@@ -6,7 +6,7 @@ This page lists what OPEN protects, who might attack it and how, and what stops 
 
 The hosted service: the [backend](https://github.com/openpickleball/backend) API, the public app, the developer site at [dev.openpb.org](https://dev.openpb.org), and the [openpickleball](https://github.com/openpickleball) GitHub organization that holds their code.
 
-No OPEN rating is live: any rating you see is a demonstration rating. The [pilot](../../PILOT.md) isn't open yet, but anyone can already sign up at [app.openpb.org](https://app.openpb.org). As of December 21, 2026, no real player has signed up, so the service holds no real player data. That can change any day, so treat every account you didn't create as a real person's, and follow the rules for [good-faith research](../../SECURITY.md#good-faith-research).
+No OPEN rating is live: any rating you see is a pilot rating, which is for testing and can change. The [pilot](../../PILOT.md) isn't open yet, but anyone can already sign up at [app.openpb.org](https://app.openpb.org). As of December 21, 2026, no real player has signed up, so the service holds no real player data. That can change any day, so treat every account you didn't create as a real person's, and follow the rules for [good-faith research](../../SECURITY.md#good-faith-research).
 
 ## What we protect
 
