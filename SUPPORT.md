@@ -1,6 +1,6 @@
 # Getting help with OPEN
 
-OPEN is in early development and run by volunteers, so replies may take a few days. Ratings are not live yet, so there are no player accounts or ratings to support.
+OPEN is in early development and run by volunteers, so replies may take a few days. You can already sign up at [app.openpb.org](https://app.openpb.org) and record matches. No official OPEN rating is live. Pilot ratings are unofficial and can change. Confirmed matches recorded in the pilot carry over and count toward official ratings.
 
 | If you want to | Go to |
 | --- | --- |
