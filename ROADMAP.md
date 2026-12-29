@@ -6,7 +6,7 @@ This page shows OPEN's priorities across the whole project, in rough order. It h
 
 No OPEN rating is live. Any rating you see in the tools below is a pilot rating, which is for testing and can change.
 
-- Reference engine: [version 1.0.0](https://pypi.org/project/openpickleball-engine/) is published
+- Reference engine, published on [PyPI](https://pypi.org/project/openpickleball-engine/)
 - Results API for approved platforms, clubs, and tournaments to submit matches
 - Ratings API for approved apps to read pilot ratings and rating history
 - Organizer tools to run events, upload results, and settle disputes
