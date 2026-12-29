@@ -26,9 +26,11 @@ Different parts of OPEN are licensed differently, because code, documentation, d
 
 ## The OPEN name
 
-Open licenses let people change and redistribute the work. They don't decide what can be called OPEN. Nothing in these licenses grants rights to the OPEN name or logo.
+Open licenses let people change and redistribute the work. They don't decide what can be called OPEN. Nothing in these licenses grants rights to the OPEN name or logo. The [brand guidelines](https://github.com/openpickleball/brand-assets/blob/main/GUIDELINES.md) say which uses are allowed, which need permission, and how to ask.
 
 Anyone can fork the code or adapt the spec, but a modified version can't present itself as the official OPEN standard or show an OPEN rating unless it conforms to the official spec, as the [mission charter](https://github.com/openpickleball/.github/blob/main/CHARTER.md) requires.
+
+If you publish a modified version, or run a public service from OPEN's code, changed or not, give it its own name and logo. You can still say that it is based on OPEN's code. The guidelines list the exceptions, such as private copies and public forks kept for contributing back.
 
 ## Player and match data
 

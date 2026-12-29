@@ -25,7 +25,7 @@ These need to be finished before anyone relies on an OPEN rating:
 - Seat the governing board and hand over control of the project ([governance](https://github.com/openpickleball/.github/blob/main/GOVERNANCE.md#current-status-founding-phase))
 - Publish validation results: predictive accuracy, calibration, stability, and breakdowns by player group. An [initial evaluation](https://github.com/openpickleball/evaluation) is published, but none of its results are confirmatory
 - Publish a data policy covering consent, export, deletion, and de-identification, before any dataset with player data is released
-- Define the conformance requirements for showing an OPEN rating, and a policy for using the OPEN name
+- Define the conformance requirements for showing an OPEN rating
 
 ## Next
 
