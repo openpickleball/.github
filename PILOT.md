@@ -5,7 +5,7 @@ The OPEN pilot is launching in January 2027. It will be small: a few real league
 **The short version:**
 
 - Every rating in the pilot is a pilot rating, not an official OPEN rating. It is for testing and can change.
-- Matches recorded in the pilot are permanent. They stay even if you delete your account.
+- Matches are permanent. They stay even if you delete your account.
 - OPEN is run by volunteers. It has no money, no legal entity, and no lawyer.
 
 ## When it starts
@@ -14,9 +14,9 @@ The OPEN pilot is launching in January 2027. Comments on this notice are open fo
 
 After comments close, the steward records what people said and what changed on [issue #63](https://github.com/openpickleball/.github/issues/63). Comments sent by email are summarized without names. The pilot opens only after that, and no league or partner platform sends in real matches before it does.
 
-We will post the exact opening date in [Announcements](https://github.com/openpickleball/.github/discussions/categories/announcements) and on issue #63. Until the pilot opens, nothing you record is permanent.
+We will post the exact opening date in [Announcements](https://github.com/openpickleball/.github/discussions/categories/announcements) and on issue #63.
 
-You can already sign up at [app.openpb.org](https://app.openpb.org). OPEN will erase everything recorded before the pilot opens, accounts included, so you will need to sign up again.
+You can already sign up at [app.openpb.org](https://app.openpb.org) and record matches. An earlier version of this notice said that OPEN would erase everything before the pilot opens. That won't happen: your account stays, and matches you record now are permanent.
 
 ## Who runs it and who holds the data
 
@@ -38,7 +38,7 @@ These copies include matches of players aged 13 to 17 and of players who have de
 
 ## Matches are permanent
 
-Once the pilot opens, matches stay in OPEN's record for good. A wrong match can be disputed, corrected, or voided, but the record of it stays. When the board approves official ratings, OPEN will calculate them from the whole record, so your confirmed pilot matches will count.
+Matches stay in OPEN's record for good, including those recorded before the pilot opens. A wrong match can be disputed, corrected, or voided, but the record of it stays. When the board approves official ratings, OPEN will calculate them from the whole record, so your confirmed matches will count.
 
 ## If you want to leave
 
@@ -53,7 +53,7 @@ You can also email info@openpb.org and ask us to delete your account.
 
 The pilot stays small on purpose. We will start with a few leagues and partner platforms, and OPEN's moderators approve each one.
 
-If you are interested, email info@openpb.org now, but wait until the pilot opens to create an organizer, register an app, or ask players to sign up. Anything set up earlier will be erased.
+If you are interested, email info@openpb.org now, but wait until the pilot opens to send in match results.
 
 - **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when a match counts only after a player on each team confirms it or a moderator releases it.
 - **Apps and league platforms:** follow [Getting approved](https://partner.openpb.org/getting-approved/) in the partner docs.
