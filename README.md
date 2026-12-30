@@ -16,7 +16,7 @@ This repository holds the organization profile and shared community files for OP
 | [partner-docs](https://github.com/openpickleball/partner-docs) | The partner docs site at [partner.openpb.org](https://partner.openpb.org) |
 | [status](https://github.com/openpickleball/status) | The public status page at [status.openpb.org](https://status.openpb.org) |
 | [evaluation](https://github.com/openpickleball/evaluation) | The published evaluation of the reference engine: methodology, results, and the pre-registered test |
-| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, and typography (brand guidelines are not yet published) |
+| [brand-assets](https://github.com/openpickleball/brand-assets) | Logos, colors, typography, and the [brand guidelines](https://github.com/openpickleball/brand-assets/blob/main/GUIDELINES.md) |
 
 ## Shared community files
 
