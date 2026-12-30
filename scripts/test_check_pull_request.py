@@ -154,7 +154,7 @@ def test_git_comments_and_the_scissors_diff_are_stripped() -> None:
 def _run(
     args: list[str], env: dict[str, str] | None = None
 ) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
+    return subprocess.run(  # noqa: S603 - a list of arguments, no shell
         [sys.executable, "-I", str(SCRIPT), *args],
         capture_output=True,
         text=True,
