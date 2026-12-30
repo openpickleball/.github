@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+# Only ruff's security rules run on these scripts.
+target-version = "py312"
+
+[lint]
+select = ["S"]
+
+[lint.per-file-ignores]
+# The tests use plain asserts.
+"test_*.py" = ["S101"]
