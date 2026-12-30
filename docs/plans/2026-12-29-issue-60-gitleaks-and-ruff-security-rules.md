@@ -20,7 +20,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 ## Facts measured on 2026-12-29
 
 - gitleaks 8.30.1 is the latest release. Its scan finds no leaks on `main` here (96 commits) or in `developers` (54 commits), so no `.gitleaksignore` is needed.
-- The engine and backend versions of `scan_secrets.sh` differ only in comments. The backend's `check_scan_secrets.sh` has one more case (q, a key added in a merge with no conflict). All 17 cases pass with gitleaks 8.30.1, in about 14 seconds.
+- The engine and backend versions of `scan_secrets.sh` differ only in comments. The backend's `check_scan_secrets.sh` has one more case (q, a key added in a merge with no conflict). All 17 cases pass with gitleaks 8.30.1, in about 14 seconds. Case r, added here in review, makes 18.
 - `uv run --project stale_prs --frozen --only-group dev ruff check scripts` works from the repository root. It uses the ruff that `stale_prs/uv.lock` pins by hash and Dependabot updates, and it does not install the `stale_prs` package.
 - With `S` on and `S101` ignored in tests, `scripts/` has five findings: `S603` and `S607` in `run_gh` in both `response_report.py` and `sync_labels.py`, and `S603` in `_run` in `test_check_pull_request.py`. `stale_prs/` has only `S101`, all in `tests/`.
 - `$/actions/...` in a reusable workflow already works from other repositories: seven call `pull-request.yml` that way.
@@ -52,7 +52,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 1. **Scan scripts.** Port both files from the engine's `main`.
    - Add `# SPDX-License-Identifier: Apache-2.0` as the second line, and say which repository the script was ported from.
    - From the backend's version, add case q and the comment about a merge that moves a file out of a skipped path.
-   - Do not change what the scan does. Fix comments that name engine-only things.
+   - Do not change what the scan does, with one exception found in review: it also checks that gitleaks' `git log` finished (see Risks), and the self-check gets a case for that (r). Fix comments that name engine-only things.
    - Mode 755, like the other scripts.
 2. **Composite action** `actions/secret-scan/action.yml`, in the form of `actions/pull-request-check/action.yml`. Three bash steps, each with `set -euo pipefail`:
    - Install gitleaks 8.30.1 for linux x64 into `$RUNNER_TEMP`, with the engine's `curl` flags and SHA-256 (`551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb`), checked before unpacking. Keep the engine's comment on how to upgrade.
@@ -74,7 +74,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 
 ## Risks
 
-- **A scan that passes without scanning** is the worst failure. The self-check covers it on every run, and the live drive tries it by hand.
+- **A scan that passes without scanning** is the worst failure. The self-check covers it on every run, and the live drive tries it by hand. gitleaks reports no error when its `git log` is killed silently, so the scan runs git through a wrapper that records the exit status, and fails unless `git log` ran once and exited 0. The engine and backend copies still have this gap.
 - **A caller's files changing the scan.** The scripts come from the pinned release, and repository configs and inline allow comments are ignored. A caller's `.gitleaksignore` does count, and its entries are printed in the log. In this repository a pull request can edit the scan itself; code owner review covers that.
 - **A failed download of gitleaks** fails the job. That is the safe direction, and a rerun fixes it.
 - **Riskiest step:** the action, since a wrong path or working directory would scan the wrong repository. The live drive runs it against a separate repository.
@@ -89,7 +89,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 ## Proof
 
 - Criteria 1 and 3: the pull request's own `gitleaks` run, and a live drive that runs the action's three steps with `GITHUB_ACTION_PATH` and `RUNNER_TEMP` set, once here and once from a throwaway repository that holds a made-up key and its own altered `scripts/scan_secrets.sh`. The second must fail on the key. The first real call from another repository comes with the `developers` pull request.
-- Criterion 2: `check_scan_secrets.sh` passes all 17 cases. As a check on the check, remove `--remerge-diff` and then the error pattern from a scratch copy of the scan: the self-check must fail both times. A wrong SHA-256 must stop the install step.
+- Criterion 2: `check_scan_secrets.sh` passes all 18 cases. As a check on the check, remove `--remerge-diff` then the error pattern, and then the `git log` status check from a scratch copy of the scan: the self-check must fail each time. A wrong SHA-256 must stop the install step.
 - Criterion 4: the lint command fails with five findings before the `noqa` comments and passes after. `ruff check .` passes in `stale_prs/`.
 - Criterion 5: the gate below, and a diff of the three Python files that shows only comments.
 - Criterion 6: read each doc against the files.
