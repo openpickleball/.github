@@ -143,7 +143,7 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 | Repository | Version scheme | Release notes |
 | --- | --- | --- |
 | `engine` | [Semantic Versioning](https://semver.org/), with the stability promise in its README | `CHANGELOG.md`, a GitHub release, and the package on PyPI |
-| `.github` (the shared `commit-message` hook and the reusable `pull-request` workflow) | Semantic Versioning (see below) | `CHANGELOG.md` and a GitHub release |
+| `.github` (the shared `commit-message` hook and the reusable `pull-request` and `secrets` workflows) | Semantic Versioning (see below) | `CHANGELOG.md` and a GitHub release |
 | `rating-spec` | The spec's own Semantic Versioning, in its README | `CHANGELOG.md`, with the RFC that approved each version |
 | `backend` | `X.Y.Z` numbers (for example `0.2.0`). What may change for partners is set by the [partner API versioning policy](https://github.com/openpickleball/backend/blob/main/docs/adr/0121-partner-api-versioning-and-deprecation.md), not by the number | GitHub releases with written notes. A generated list of changes is not enough on its own |
 | `clients` | The same version as the backend release it was built from ([ADR 0142](https://github.com/openpickleball/backend/blob/main/docs/adr/0142-generated-partner-clients.md)) | GitHub releases, and the packages on PyPI and npm |
@@ -154,7 +154,7 @@ Each repository says how it is versioned in its own README or `CONTRIBUTING.md`.
 - **Who cuts a release.** A maintainer of that repository. During the founding phase, an owner can too.
 - **First release of `backend` and `frontend`.** Each service cuts its first release when it first deploys to production, and then one for every production deploy.
 - **The shared checks in `.github`.** A major version is any change that can make a commit or pull request fail when it passed before, such as a new or stricter rule. A minor version adds something without failing anything that passed. A patch fixes a bug or improves a message. Every release gets a `CHANGELOG.md` entry and a GitHub release.
-- **Pinning the shared checks.** Other repositories pin the hook and the workflow to the release's commit SHA with the version in a comment (`@<sha> # v1.0.0`). Dependabot keeps the pins current: the `github-actions` ecosystem for the workflow, and the `pre-commit` ecosystem for the hook.
+- **Pinning the shared checks.** Other repositories pin the hook and the workflows to the release's commit SHA with the version in a comment (`@<sha> # v1.0.0`). Dependabot keeps the pins current: the `github-actions` ecosystem for the workflows, and the `pre-commit` ecosystem for the hook.
 
 ## Becoming a maintainer
 

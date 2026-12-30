@@ -264,8 +264,8 @@ type GhRunner = Callable[[list[str]], GhResult]
 
 def run_gh(args: list[str]) -> GhResult:
     try:
-        done = subprocess.run(
-            ["gh", *args], capture_output=True, text=True, check=False
+        done = subprocess.run(  # noqa: S603 - a list of arguments, no shell
+            ["gh", *args], capture_output=True, text=True, check=False  # noqa: S607 - the owner's own gh, from their PATH
         )
     except FileNotFoundError as error:
         raise GhError("gh is not installed: https://cli.github.com") from error

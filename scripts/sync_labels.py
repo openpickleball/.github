@@ -284,8 +284,8 @@ type GhRunner = Callable[[list[str], str | None], GhResult]
 def run_gh(args: list[str], stdin: str | None) -> GhResult:
     """Run `gh` with these arguments, sending stdin when it is given."""
     try:
-        done = subprocess.run(
-            ["gh", *args],
+        done = subprocess.run(  # noqa: S603 - a list of arguments, no shell
+            ["gh", *args],  # noqa: S607 - the owner's own gh, from their PATH
             input=stdin,
             capture_output=True,
             text=True,

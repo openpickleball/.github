@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
 # Tests the Python scripts in scripts/: the pull request checks other
 # repositories run, and the label sync and response report an organization
-# owner runs locally. Also lints and tests the stale pull request tool in
-# stale_prs/.
+# owner runs locally. Also tests the scan step of actions/secret-scan, runs
+# ruff's security rules on scripts/ (scripts/ruff.toml), and lints and tests
+# the stale pull request tool in stale_prs/.
 name: Scripts
 
 on:
@@ -25,6 +26,19 @@ jobs:
       - run: python3 -I scripts/test_check_pull_request.py
       - run: python3 -I scripts/test_sync_labels.py
       - run: python3 -I scripts/test_response_report.py
+      - run: python3 -I scripts/test_secret_scan.py
+
+  lint:
+    name: lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      # The ruff that stale_prs/uv.lock pins, without installing stale_prs.
+      - run: uv run --project stale_prs --frozen --only-group dev ruff check scripts
 
   stale-prs:
     name: stale-prs
