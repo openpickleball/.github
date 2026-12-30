@@ -38,12 +38,13 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 
 - `scripts/scan_secrets.sh` (new)
 - `scripts/check_scan_secrets.sh` (new)
+- `scripts/test_secret_scan.py` (new)
 - `actions/secret-scan/action.yml` (new)
 - `.github/workflows/secrets.yml` (new)
 - `scripts/ruff.toml` (new)
 - `scripts/response_report.py`, `scripts/sync_labels.py`, `scripts/test_check_pull_request.py`: `noqa` comments only
 - `stale_prs/pyproject.toml`: the `S` rules
-- `.github/workflows/scripts.yml`: a `lint` job, and the header
+- `.github/workflows/scripts.yml`: a `lint` job, the new test file, and the header
 - `CHANGELOG.md`, `CONTRIBUTING.md`, `README.md`, `docs/security/threat-model.md`
 - This plan
 
@@ -57,7 +58,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 2. **Composite action** `actions/secret-scan/action.yml`, in the form of `actions/pull-request-check/action.yml`. Three bash steps, each with `set -euo pipefail`:
    - Install gitleaks 8.30.1 for linux x64 into `$RUNNER_TEMP`, with the engine's `curl` flags and SHA-256 (`551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb`), checked before unpacking. Keep the engine's comment on how to upgrade.
    - `bash "$GITHUB_ACTION_PATH/../../scripts/check_scan_secrets.sh" "$RUNNER_TEMP/gitleaks"`
-   - `bash "$GITHUB_ACTION_PATH/../../scripts/scan_secrets.sh" "$RUNNER_TEMP/gitleaks" HEAD`
+   - `bash "$GITHUB_ACTION_PATH/../../scripts/scan_secrets.sh" "$RUNNER_TEMP/gitleaks" HEAD`, between `::stop-commands::<token>` and `::<token>::` (see Risks). `scripts/test_secret_scan.py` tests this step, and `scripts.yml` runs it.
 3. **Workflow** `.github/workflows/secrets.yml`.
    - Triggers: `workflow_call`, `pull_request`, `push` to `main`, and `workflow_dispatch`. No paths filter. `permissions: contents: read`.
    - One job, `gitleaks`, named `gitleaks`, with a 10 minute timeout: `actions/checkout` at the pin the other workflows use, with `fetch-depth: 0` and `persist-credentials: false`, then `uses: $/actions/secret-scan`.
@@ -76,6 +77,7 @@ This pull request covers this repository only, so it says `Part of #60` and the 
 
 - **A scan that passes without scanning** is the worst failure. The self-check covers it on every run, and the live drive tries it by hand. gitleaks reports no error when its `git log` is killed silently, so the scan runs git through a wrapper that records the exit status, and fails unless `git log` ran once and exited 0. The engine and backend copies still have this gap.
 - **A caller's files changing the scan.** The scripts come from the pinned release, and repository configs and inline allow comments are ignored. A caller's `.gitleaksignore` does count, and its entries are printed in the log. In this repository a pull request can edit the scan itself; code owner review covers that.
+- **Text in the log that the runner obeys.** The scan prints `.gitleaksignore` entries, file names, and matched lines, which a pull request controls. A workflow command in one, such as `##[add-mask]`, could hide a skipped finding from the log, so the scan step turns commands off with a random token while the scan runs.
 - **A failed download of gitleaks** fails the job. That is the safe direction, and a rerun fixes it.
 - **Riskiest step:** the action, since a wrong path or working directory would scan the wrong repository. The live drive runs it against a separate repository.
 
@@ -100,6 +102,7 @@ Gate, from the repository root:
 python3 -I scripts/test_check_pull_request.py
 python3 -I scripts/test_sync_labels.py
 python3 -I scripts/test_response_report.py
+python3 -I scripts/test_secret_scan.py
 uv run --project stale_prs --frozen --only-group dev ruff check scripts
 (cd stale_prs && uv run --frozen ruff check . && uv run --frozen ruff format --check . && uv run --frozen pytest -q)
 bash scripts/check_scan_secrets.sh <gitleaks>
