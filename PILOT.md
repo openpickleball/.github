@@ -32,9 +32,11 @@ Ratings stay pilot ratings at least until the rating engine has been tuned on en
 
 ## How matches are used
 
-Pilot matches are used to calculate the pilot ratings and to test and improve the rating engine. Volunteers approved by OPEN do that work on copies with names, OPEN Codes, places, events, and clubs taken out, and with the dates moved. Someone who knows a match well might still recognize it, so OPEN treats each copy as personal data and never publishes it.
+Pilot matches are used to calculate the pilot ratings and to test and improve the rating engine. Volunteers approved by OPEN do part of that work, on copies with names, OPEN Codes, places, events, and clubs taken out, and with the dates moved. Someone who knows a match well might still recognize it, so OPEN treats each copy as personal data and never publishes it.
 
 These copies include matches of players aged 13 to 17 and of players who have deleted their accounts. You can't opt out yet. The Privacy Policy has the details under "Improving the rating engine".
+
+The person who runs OPEN will also keep private files of match results, to check how well the ratings predict matches. These files will hold OPEN Codes, events, clubs, and real dates, and the estimated rating of players who gave one. They will include matches of players aged 13 to 17 and of players who have deleted their accounts. OPEN will never share or publish them, or publish anything from them about a single player. No file has been made yet. The Privacy Policy has the details under "Checking how well ratings predict matches".
 
 ## Matches are permanent
 
@@ -55,7 +57,7 @@ The pilot stays small on purpose. We will start with a few leagues and partner p
 
 If you are interested, email info@openpb.org now, but wait until the pilot opens to send in match results.
 
-- **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Every player in them needs their own OPEN account first. A new organizer starts with a trial period, when a match counts only after a player on each team confirms it or a moderator releases it.
+- **Leagues, clubs, and tournaments:** email info@openpb.org. You create an organizer in the app, turn on two-factor sign-in, and ask for the organizer to be verified. Then you can upload results. Upload each result within 30 days of the day the match was played. OPEN can't take older results, so don't save them up while you wait for the pilot to open. Every player in your results needs their own OPEN account first. A new organizer starts with a trial period, when a match counts only after a player on each team confirms it or a moderator releases it. If neither happens within 30 days after you send the match, OPEN voids it, and it usually can't be sent again. So ask your players to confirm their matches soon.
 - **Apps and league platforms:** follow [Getting approved](https://partner.openpb.org/getting-approved/) in the partner docs.
 
 Joining is free.
@@ -68,6 +70,7 @@ Read this before you join, and share it with your players:
 >
 > - Ratings in the pilot are pilot ratings. They are for testing and can change. They are not official OPEN ratings and shouldn't decide who can enter an event.
 > - Match results sent to OPEN are permanent. They stay in OPEN's record even if you delete your account, and confirmed matches will count when official ratings start.
+> - Some matches count only after you confirm them. Open the app to check for matches that wait for you. A match that waits for more than 30 days is voided and doesn't count.
 > - OPEN also uses match results, with names taken out, to improve its rating engine.
 > - You need your own OPEN account for your matches to be recorded, and you must be 13 or older to have one. You can get a copy of your data or delete your account at any time.
 >
